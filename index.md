@@ -4,4 +4,4 @@ layout: home
 nav_order: 1
 ---
 
-Here is the homepage
+Here is the homepage.
