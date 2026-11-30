@@ -4,6 +4,7 @@ layout: default
 parent: For students
 ---
 
+# MADTSHIRTS Singalong
 
 How do we talk and write about music? That's easy! MADTSHIRTS!
 
