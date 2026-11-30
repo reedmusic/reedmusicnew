@@ -1,6 +1,6 @@
 ---
 title: Induction 2026
-parent: For Students
+parent: For students
 ---
 
 
