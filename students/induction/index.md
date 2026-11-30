@@ -1,6 +1,7 @@
 ---
 title: Induction 2026
 parent: For Students
+layout: default
 ---
 
 
