@@ -1,13 +1,8 @@
 ---
 title: Induction 2026
-<<<<<<< HEAD
-parent: For Students
-layout: default
-=======
 parent: For students
->>>>>>> 2b1a343ff329a35ec789c1970011f4d3ba17b240
+layout: default
 ---
-
 
 Thank you for taking part in SWCHS Induction 2026! Please find below the list of resources that you'll need to get ready for September.
 
