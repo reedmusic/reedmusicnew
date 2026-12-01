@@ -1,6 +1,7 @@
 ---
 title: Teacher tools
 layout: default
+parent: For teachers
 ---
 
 # Teacher Tools
