@@ -4,6 +4,11 @@ parent: For students
 layout: default
 ---
 
+# A Level Music Induction 2026
+
+<img src="headphone.jpg" align="left" margin="0px 20px 0px 0px" />
+
+
 Thank you for taking part in SWCHS Induction 2026! Please find below the list of resources that you'll need to get ready for September.
 
 If you have any problems or questions, don't hesitate to email me at ereed - at - swchs.net
