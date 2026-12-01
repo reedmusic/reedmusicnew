@@ -1,5 +1,6 @@
 ---
 title: Template page
+layout: default
 parent: For teachers
 
 ---
@@ -18,7 +19,7 @@ Larger text but less weight
 
 ---
 
-# First sectino
+# First section
 
 
 # Second section
