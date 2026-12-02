@@ -1,8 +1,6 @@
 ---
 title: Iconic notation
 layout: default
-
-
 ---
 
 # Iconic notation grids
