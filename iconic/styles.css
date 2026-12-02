@@ -1,0 +1,80 @@
+
+summary {
+  font-size: 20pt;
+}
+
+table {
+	border: 0px solid black;
+	border-collapse: collapse;
+	width: 85%;
+	text-align: center;
+	font-size: 45pt;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 15%;
+	margin-bottom: 15%;
+}
+
+td {
+	font-size: 45pt;
+	font-weight: bold;
+	font-family: sans-serif;
+}
+
+input[type="checkbox"] {
+  transform:scale(4, 4);
+}
+
+#footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+
+tr { height: 100px }
+tr.header { height: 30px }
+td { width: 5.625% }
+td.label { width: 10% }
+
+
+
+.sub2 td:nth-child(2n+2) {
+ border-left: dotted 2px black;
+}
+
+.sub3 td:nth-child(3n+2) {
+ border-left: dotted 2px black;
+}
+
+.sub4 td:nth-child(4n+2) {
+ border-left: dotted 2px black;
+}
+
+.length4 td:nth-child(4n+2) {
+ border-left: solid 4px black;
+}
+
+.length6 td:nth-child(6n+2) {
+ border-left: solid 4px black;
+}
+
+.length8 td:nth-child(8n+2) {
+ border-left: solid 4px black;
+}
+
+.length16 td:nth-child(16n+2) {
+ border-left: solid 4px black;
+}
+
+.sum1 { visibility: visible }
+
+
+
+
+
+
+
+
+
+
