@@ -1,5 +1,5 @@
 ---
-title: Y7
+title: Year 7
 layout: default
 
 
@@ -21,8 +21,5 @@ Welcome to Music!
 1. TOC
 {:toc}
 -->
-
-
----
 
 

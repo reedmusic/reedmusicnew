@@ -1,6 +1,6 @@
 ---
 title: Induction 2026
-parent: For students
+parent: Year 12 Music
 layout: default
 ---
 
