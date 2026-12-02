@@ -34,11 +34,13 @@ Randomised quizzes from your bank of questions and answers.
 
 [Download Roulette here](https://github.com/MrReedSWCHS/teacher-tools/raw/main/downloads/roulette.xlsx).
 
-The retrieval roulette is a bank of questions and answers from which a random quiz is automatically generated.
+**You supply**: a bank of questions and answers.
+
+**Retrieval roulette**: automatically presents a selection that can be copied and pasted or screenshotted into a resource
 
 It supports retrieval practice and spaced repetition: questions from previous and current topics are mixed up randomly (at your control).
 
-### Features
+### Sheet function
 
 ![](img/roulette2.png)
 

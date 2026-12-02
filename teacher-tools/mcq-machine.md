@@ -8,7 +8,8 @@ parent: Teacher tools
 # MCQ Machine
 {: .no_toc }
 
-A randomised multiple-choice generator. {: .fs-6 .fw-300 }
+A randomised multiple-choice generator. Great for class discussions arising from your misdirections and distractors!
+{: .fs-6 .fw-300 }
 
 
 
