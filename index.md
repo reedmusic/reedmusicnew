@@ -10,5 +10,5 @@ Music teaching and learning resources for myself, my classes and occasionally th
 
 ## What's new?
 
-[MADTSHIRTS Singalong](7/madtshirts)
+[MADTSHIRTS Singalong](y7/madtshirts)
 
