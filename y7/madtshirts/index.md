@@ -1,7 +1,7 @@
 ---
 title: MADTSHIRTS Singalong
 layout: default
-parent: Y7
+parent: Year 7
 ---
 
 # MADTSHIRTS Singalong
