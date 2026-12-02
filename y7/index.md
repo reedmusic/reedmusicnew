@@ -1,7 +1,7 @@
 ---
 title: Year 7
 layout: default
-nav_order: 1
+nav_order: 2
 
 ---
 
