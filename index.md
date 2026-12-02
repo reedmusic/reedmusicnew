@@ -4,4 +4,12 @@ layout: home
 nav_order: 1
 ---
 
-Here is the homepage.
+# Welcome
+
+Music teaching resources for myself, my classes and occasionally the world!
+
+## What's new?
+
+[MADTSHIRTS Singalong](students/madtshirts)
+
+
