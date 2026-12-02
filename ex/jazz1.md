@@ -7,7 +7,7 @@ layout: default
 
 
 <style>
-	details { display: inline }
+	details { display: inline; color: red }
 </style>
 
 
