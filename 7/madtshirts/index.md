@@ -1,7 +1,7 @@
 ---
 title: MADTSHIRTS Singalong
 layout: default
-parent: For students
+parent: Y7
 ---
 
 # MADTSHIRTS Singalong

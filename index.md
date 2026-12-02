@@ -10,6 +10,6 @@ Music teaching resources for myself, my classes and occasionally the world!
 
 ## What's new?
 
-[MADTSHIRTS Singalong](students/madtshirts)
+[MADTSHIRTS Singalong](7/madtshirts)
 
 
