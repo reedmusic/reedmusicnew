@@ -12,7 +12,7 @@ table {
 	border-collapse: collapse;
 	width: 85%;
 	text-align: center;
-	font-size: 45pt;
+	font-size: 35pt;
 	margin-left: auto;
 	margin-right: auto;
 	margin-top: 15%;
@@ -20,7 +20,7 @@ table {
 }
 
 td {
-	font-size: 45pt;
+	font-size: 35pt;
 	font-weight: bold;
 	font-family: sans-serif;
 }
@@ -38,7 +38,7 @@ input[type="checkbox"] {
 
 tr { height: 100px }
 tr.header { height: 30px }
-td { width: 5.625% }
+td { width: 5.025% }
 td.label { width: 10% }
 
 
@@ -64,6 +64,10 @@ td.label { width: 10% }
 }
 
 .length8 td:nth-child(8n+2) {
+ border-left: solid 4px black;
+}
+
+.length9 td:nth-child(9n+2) {
  border-left: solid 4px black;
 }
 
