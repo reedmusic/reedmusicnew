@@ -13,3 +13,6 @@ Music teaching and learning resources for myself, my classes and occasionally th
 [MADTSHIRTS Singalong](y7/madtshirts)
 
 [Iconic notation grids](iconic/iconic.htm)
+
+{: .highlight }
+A paragraph
