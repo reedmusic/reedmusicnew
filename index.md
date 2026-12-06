@@ -16,3 +16,12 @@ Music teaching and learning resources for myself, my classes and occasionally th
 
 {: .highlight }
 A paragraph
+
+{: .important-title }
+> My important title
+>
+> A paragraph
+>
+> Another paragraph
+>
+> The last paragraph
