@@ -15,7 +15,3 @@ Music teaching and learning resources for myself, my classes and occasionally th
 [Iconic notation grids](iconic/iconic.htm)
 
 
----
-
-{: .warning } 
-> This website is under active construction. 
