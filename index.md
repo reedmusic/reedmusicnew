@@ -14,14 +14,8 @@ Music teaching and learning resources for myself, my classes and occasionally th
 
 [Iconic notation grids](iconic/iconic.htm)
 
-{: .highlight }
-A paragraph
 
-{: .important-title }
-> My important title
->
-> A paragraph
->
-> Another paragraph
->
-> The last paragraph
+---
+
+{: .warning } 
+> This website is under active construction. 
