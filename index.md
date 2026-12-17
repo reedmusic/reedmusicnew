@@ -14,5 +14,6 @@ Music teaching and learning resources for myself, my classes and occasionally th
 
 [Iconic notation grids](iconic/iconic.htm)
 
-{: .warning }
-A paragraph containing a warning!
+
+{: .highlight }
+A paragraph
