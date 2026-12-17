@@ -4,6 +4,8 @@ layout: home
 nav_order: 1
 ---
 
+<img src="img/Slide1.png">
+
 # Welcome
 
 Music teaching and learning resources for myself, my classes and occasionally the world!
