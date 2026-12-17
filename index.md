@@ -17,3 +17,9 @@ Music teaching and learning resources for myself, my classes and occasionally th
 
 {: .highlight }
 A paragraph
+
+{: .warning }
+Warning?
+
+{: .warning}
+Warning?
