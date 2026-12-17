@@ -15,11 +15,20 @@ Music teaching and learning resources for myself, my classes and occasionally th
 [Iconic notation grids](iconic/iconic.htm)
 
 
-{: .highlight }
-A paragraph
-
-{: .warning }
+{: .highlight}
 Warning?
+
+{: .important}
+Warning?
+
+{: .new}
+Warning?
+
+
+{: .note}
+Warning?
+
 
 {: .warning}
 Warning?
+
